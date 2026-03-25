@@ -1,0 +1,28 @@
+
+UPDATE products SET display_name = 'Green Apple' WHERE name = 'Æble Granny Smith (IT)';
+UPDATE products SET display_name = 'Brioche Buns w/Sesame' WHERE name = 'Brioche Premium m/Sesam Skåret';
+UPDATE products SET display_name = 'Lemon' WHERE name = 'Citron (ES)';
+UPDATE products SET display_name = 'Drinking Water' WHERE name = 'Drikkevand';
+UPDATE products SET display_name = 'Durum Flour Semolina Organic' WHERE name = 'Durummel Semolina Øko';
+UPDATE products SET display_name = 'Frying Oil' WHERE name = 'Fritureolie';
+UPDATE products SET display_name = 'Glass Cleaner' WHERE name = 'Glasrens Crystal Shine';
+UPDATE products SET display_name = 'Steel Scourer 60g' WHERE name = 'Grydesvamp Stål 60 g';
+UPDATE products SET display_name = 'Shredded Carrots 3-5mm' WHERE name = 'Gulerødder Snittet 3-5 mm (EU)';
+UPDATE products SET display_name = 'Dish Soap Manual' WHERE name = 'Håndopvask Manuel';
+UPDATE products SET display_name = 'Wheat Flour Elephant' WHERE name = 'Hvedemel Elephant';
+UPDATE products SET display_name = 'Shredded White Cabbage 3-4mm' WHERE name = 'Hvidkål Snittet 3-4 mm (DE)';
+UPDATE products SET display_name = 'Coriander Bunches' WHERE name = 'Koriander i BDT (KE)';
+UPDATE products SET display_name = 'Environmental Fee' WHERE name = 'Miljøgebyr';
+UPDATE products SET display_name = 'Panko Breadcrumbs' WHERE name = 'Pankorasp';
+UPDATE products SET display_name = 'Red Snack Pepper' WHERE name = 'Peberfrugt Snack Rød (MA)';
+UPDATE products SET display_name = 'Curly Parsley Bunches' WHERE name = 'Persille Krus i BDT (IT)';
+UPDATE products SET display_name = 'French Fries Steakhouse' WHERE name = 'PommesFrites Steakhouse';
+UPDATE products SET display_name = 'Remoulade Portions' WHERE name = 'Remoulade Portionspakning';
+UPDATE products SET display_name = 'Red Cabbage' WHERE name = 'Rødkål (DK)';
+UPDATE products SET display_name = 'Shredded Red Cabbage 2-4mm' WHERE name = 'Rødkål Snittet 2-4 mm (EU)';
+UPDATE products SET display_name = 'Lollo Bionda Lettuce' WHERE name = 'Salat Krøl Lollo Bionda (ES)';
+UPDATE products SET display_name = 'Salad Mayo Portions' WHERE name = 'Salatmayonnaise Portion';
+UPDATE products SET display_name = 'Cheddar Cheese Sliced' WHERE name = 'Skiveost Cheddar Rød 50+';
+UPDATE products SET display_name = 'Scouring Sponge Green' WHERE name = 'Skuresvamp Rengøring Grøn';
+UPDATE products SET display_name = 'Pointed Cabbage' WHERE name = 'Spidskål (ES)';
+UPDATE products SET display_name = 'Ketchup Portions' WHERE name = 'Tomatketchup Portionspakning';

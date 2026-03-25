@@ -1,0 +1,1 @@
+ALTER TABLE public.products ADD COLUMN storage_type text DEFAULT NULL;

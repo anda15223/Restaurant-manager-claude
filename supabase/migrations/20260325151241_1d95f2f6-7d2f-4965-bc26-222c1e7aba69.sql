@@ -1,0 +1,1 @@
+ALTER TABLE public.supplier_packaging_rules ALTER COLUMN product_id DROP NOT NULL;

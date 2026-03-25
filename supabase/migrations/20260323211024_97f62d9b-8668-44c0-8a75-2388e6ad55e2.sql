@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS sales_item_lines_unique_idx ON public.sales_item_lines (location, date, pos_item_name) WHERE pos_item_name IS NOT NULL;

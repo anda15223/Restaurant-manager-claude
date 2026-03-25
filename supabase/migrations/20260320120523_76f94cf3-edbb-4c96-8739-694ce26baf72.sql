@@ -1,0 +1,1 @@
+ALTER TABLE public.products ADD COLUMN IF NOT EXISTS setup_complete boolean NOT NULL DEFAULT false;

@@ -1,0 +1,1 @@
+ALTER TABLE public.purchases ADD COLUMN force_confirmed boolean NOT NULL DEFAULT false;

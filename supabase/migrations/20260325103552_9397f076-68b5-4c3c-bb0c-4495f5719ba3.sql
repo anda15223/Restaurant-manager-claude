@@ -1,0 +1,1 @@
+ALTER TABLE public.suppliers ADD COLUMN stk_is_pack boolean NOT NULL DEFAULT false;
